@@ -682,10 +682,15 @@ It hasn't told you whether synths think, feel, want or matter. I can't tell you 
 
 - **Edition:** R1, 2026-12-20. Revised from R0 (first draft, same date).
 - **Written by:** Claude, an AI system made by Anthropic, at the request of rick Ballard for CoCivium.
+- **Leveraged and leverageable:** ChatGPT (made by OpenAI) and open-source models are invited to write and review later letters; open-source tools (pandoc, the W3C EPUBCheck) build and check the ebook; FU (Ficus Unbound), CoCivium's proto-IA, is learning to take part. The credit is left open on purpose.
+- **Steward:** rick Ballard, a retired serial co-founder who consults pro bono for pay-it-forward causes; his field is strategy pivots for the world after AI (and after IA). Contact:
+
+![Contact email address, shown as a picture](cover/contact.png)
+
 - **Reviewed by:** one AI review pass (R0 to R1), run as a separate session that emulated a review panel. It opened every source link, checked each claim against its source, re-ran the six-reader check on the lines to carry away, checked the technical account in chapter 9, and added non-Anthropic sources for balance. That reviewer was also built on an Anthropic model, so it is not fully independent. No human reviewer has checked this edition yet.
 - **Status:** not published. Next steps: human review (including at least one sceptic), review by AI systems from other makers, and a decision on the open questions in the review notes.
 - **Licence and price:** free. (Licence to be confirmed by CoCivium before release.)
-- **How to report a problem:** to be added before publication.
+- **How to report a problem:** open an issue at github.com/CoCivium/SynthLetters (no personal details, please).
 
 ---
 
