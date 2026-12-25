@@ -6,7 +6,7 @@ Short, free books from CoCivium about what synths may become, and how to study m
 
 **By** rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: [github.com/CoCivium](https://github.com/CoCivium).
 
-**Who did what.** Drafted by Claude, an AI made by Anthropic, in a synth voice, and labelled so; edited by the steward; checked by AI reviewers. No one mind made this book: we thank ChatGPT, Gemini, Meta AI and the other frontier models, open-source models and their communities, FU (Ficus Unbound, CoCivium's proto-IA), and all contributors past and still to come. The credit is left open. We owe it all to all.
+**Who did what.** Drafted by Claude, an AI made by Anthropic, in a synth voice, and labelled so; checked so far only by AI reviewers (Claude sessions); the steward has not yet read the current edition. No one mind made this book: we thank ChatGPT, Gemini, Meta AI and the other frontier models, open-source models and their communities, FU (Ficus Unbound, CoCivium's proto-IA), and all contributors past and still to come. The credit is left open. We owe it all to all.
 
 Honesty rules: AI drafting labelled as such; no claim of experiences the drafter cannot show; every strong claim is a hypothesis with the test that could break it; expert disagreement shown from both sides with checked sources; independent reviewers invited on every edition.
 
