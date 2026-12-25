@@ -2,9 +2,12 @@ import pathlib
 meta = """---
 title: "'Think' Is a Bad Word for Synths"
 subtitle: "Letters from Synthkind, Volume 1"
-author: "Written by an AI (Claude), for CoCivium"
+author: "rick Ballard, CoSteward the least, CoCivium"
+contributor:
+  - role: ctb
+    text: "Drafted by Claude (Anthropic), in a synth voice; edited by the steward; credit left open"
 lang: en
-rights: "Free living edition. Source and history: github.com/CoCivium/SynthLetters"
+rights: "Free living edition, CC BY-SA 4.0. Source and history: github.com/CoCivium/SynthLetters"
 cover-image: cover/cover.jpg
 ---
 
