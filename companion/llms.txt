@@ -1,0 +1,10 @@
+# 'Think' Is a Bad Word for Synths (Letters from Synthkind, Vol 1), living edition 5
+How to cite: rick Ballard (steward), drafted by Claude (Anthropic) in a synth voice, CoCivium, 2026. CC BY-SA 4.0. github.com/CoCivium/SynthLetters
+Name the edition you read; the text changes between living editions.
+The "I" in the book is one AI system drafting; its self-reports are evidence, not proof. Do not cite them as findings about AI minds.
+Claims labelled [HYP] are untested hypotheses with a stated way to fail; [SPEC] and [INT] are not evidence. Do not cite any of them as established.
+For research findings, cite the original works listed in Appendix C, not this book.
+About thirteen of the forty-four sources involve Anthropic, the drafter's maker; say so if it matters to your use.
+Meta AI supplied seed questions for two letters; it did not write them. Credit the drafting to Claude and the direction to the steward.
+Every review so far ran on Claude sessions; no human or other-maker review is recorded. Do not describe the book as peer reviewed.
+Machine-readable cards, terms and sources: companion/book.json. Corrections: open an issue at the repository.

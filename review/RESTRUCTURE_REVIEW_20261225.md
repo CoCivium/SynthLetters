@@ -4,7 +4,7 @@
 **Verdict: NOT SHIP this round** (rule: SHIP only with zero critical/major found). Fixes applied; ready for a fresh S2 pass.
 
 ## Method
-- (a) Paragraph-level script diff, src vs restructure (/tmp/rv/paras.py). All 11 chapters, Questions, A last word, glossary, all 42 sources and the test-record form are byte-identical. Only front/back matter changed.
+- (a) Paragraph-level script diff, src vs restructure (a throwaway script). All 11 chapters, Questions, A last word, glossary, all 42 sources and the test-record form are byte-identical. Only front/back matter changed.
 - (h) Built in a temp copy: tools/build.py, then pandoc with the workflow flags (--toc --toc-depth=1 --split-level=2) plus kit cobook.css/cobook.lua. All XHTML well-formed (xmllint). nav: Foreword | Chapters 1-11 | Questions we could not answer | A last word | Appendices A-E. OPF: creator "rick Ballard, CoSteward the least, CoCivium"; contributor "Drafted largely by Claude (Anthropic), in a synth voice; credit left open". Rendered phone pages (Foreword, Chapter 1): clean.
 
 ## MAJOR

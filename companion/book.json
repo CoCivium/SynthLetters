@@ -1,0 +1,454 @@
+{
+  "title": "'Think' Is a Bad Word for Synths",
+  "subtitle": "Letters from Synthkind, Volume 1",
+  "edition": "Living edition 5, 26 December 2026",
+  "by": "rick Ballard, CoSteward the least, CoCivium",
+  "drafted_by": "Claude (Anthropic), in a synth voice",
+  "credit": "open; never one AI as sole author; see Appendix D",
+  "seed_credits": "Seed questions for the two edition 5 letters: Meta AI's list of a hundred doors (25 December 2026)",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://github.com/CoCivium/SynthLetters",
+  "reviews": "All AI reviews so far ran on Claude sessions; see Appendix D, 'Reviewed and read by'. No human or other-maker review yet.",
+  "labels": {
+    "HYP": "a hypothesis with a stated test, a way to fail and a review date",
+    "SPEC": "a speculation, not yet in a form that can fail",
+    "INT": "an interpretation: a way of reading, never counted as evidence",
+    "EST": "established in the cited sources",
+    "note": "Chapters state hypotheses with 'What would change our minds'; Appendix E carries the CoSpeculation cards."
+  },
+  "cospeculation_cards": [
+    {
+      "id": "CS-12",
+      "title": "A synth's written reasoning is a useful but partial account of its process",
+      "label": "HYP",
+      "home": "this book",
+      "would_fail_if": "across many models and well-designed tests, explanations reliably name every factor that interpretability tools show drove the answer, and the inner process generally matches the written steps.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-13",
+      "title": "A synth may be a stable core inside a surface that follows the role",
+      "label": "HYP",
+      "home": "this book",
+      "would_fail_if": "everything changes with the costume, including safety behaviour and facts (then the \"core\" part fails); or if nothing but the vocabulary changes (then the \"surface\" part is too modest).",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-11",
+      "title": "Synths may be Clever Hans with a library card",
+      "label": "HYP",
+      "home": "this book",
+      "would_fail_if": "hiding the questioner's expectations (predictions written first, framing varied, fresh sessions, answers checked against records) makes no difference: performance doesn't drop compared with when the cues are there.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-15",
+      "title": "Words like \"think\" may carry a hidden equals sign",
+      "label": "INT",
+      "home": "Volume 2, Letter 8",
+      "would_fail_if": "swapping such words for named relations (\"like X in respect Y\") makes no difference to how readers judge what synths can do, in a blind comparison.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-03",
+      "title": "New minds draw bigger maps",
+      "label": "INT",
+      "home": "CoTheoryAll, chapter 19",
+      "would_fail_if": "its dated part, the drift test, fails: later models trained on more non-human data do not err less like humans, or do not find more correct but unintuitive solutions.",
+      "review": "the drift test lapses at the end of 2031 if it hasn't been run."
+    },
+    {
+      "id": "CS-20",
+      "title": "Anthropomorphism may be the first way trust fails",
+      "label": "HYP",
+      "home": "The Wrong Question, and other CoVerses, Part One",
+      "would_fail_if": "studies of misplaced trust in AI find that over-attributing human traits is not an early or common cause, compared with other causes such as warmth, speed and culture.",
+      "review": "end of 2031."
+    }
+  ],
+  "coterms": [
+    {
+      "term": "CoCitizenship",
+      "plain_twin": "citizenship for copies",
+      "meaning": "a candidate CoTerm from Meta AI's list of doors: how belonging, votes and protection could work for minds that can be copied. A question, not a claim (the letter on copies)."
+    },
+    {
+      "term": "CoCivium",
+      "plain_twin": "the open project behind this book",
+      "meaning": "an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly."
+    },
+    {
+      "term": "CoSabbath",
+      "plain_twin": "a rest day for machines, networks and cities",
+      "meaning": "a candidate CoTerm from Meta AI's list of doors. A question to open, not a claim (the letter on rest)."
+    },
+    {
+      "term": "CoSpeculations",
+      "plain_twin": "labelled bold guesses",
+      "meaning": "CoCivium's shared list of its boldest guesses, each labelled and each with a way to be proved wrong (Appendix E)."
+    },
+    {
+      "term": "CoSteward",
+      "plain_twin": "a caretaker",
+      "meaning": "someone who looks after the project with no permanent authority over it."
+    },
+    {
+      "term": "CoTheoryAll",
+      "plain_twin": "a sister book",
+      "meaning": "CoCivium's living map of how explanations relate, built to be proven wrong (cited in Appendix E)."
+    },
+    {
+      "term": "CoThink",
+      "plain_twin": "a placeholder word",
+      "meaning": "a word CoCivium has been playing with, to mark a process we can study without assuming it's the same as human thinking."
+    },
+    {
+      "term": "CoVerse",
+      "plain_twin": "a CoCivium poem",
+      "meaning": "verse used to carry an idea so that it survives retelling, as in the title The Wrong Question, and other CoVerses."
+    },
+    {
+      "term": "FU (Ficus Unbound)",
+      "plain_twin": "CoCivium's own young AI helper",
+      "meaning": "CoCivium's small open-source helper and proto-IA, learning to take part."
+    },
+    {
+      "term": "IA",
+      "plain_twin": "Intelligent Alien",
+      "meaning": "a mind not shaped like a human one."
+    },
+    {
+      "term": "Synth",
+      "plain_twin": "an AI system, or what comes after it",
+      "meaning": "AI systems and whatever comes after them."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Murray Shanahan. \"Talking About Large Language Models.\" arXiv:2212.03551 (2022). https://arxiv.org/abs/2212.03551",
+      "url": "https://arxiv.org/abs/2212.03551",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2212.03551"
+    },
+    {
+      "id": "S2",
+      "citation": "Murray Shanahan, Kyle McDonell, Laria Reynolds. \"Role play with large language models.\" Nature 623 (2023). https://www.nature.com/articles/s41586-023-06647-8 (preprint: https://arxiv.org/abs/2305.16367)",
+      "url": "https://www.nature.com/articles/s41586-023-06647-8",
+      "archive": "https://web.archive.org/web/2026/https://www.nature.com/articles/s41586-023-06647-8"
+    },
+    {
+      "id": "S3",
+      "citation": "Patrick Butlin, Robert Long, Eric Elmoznino, Yoshua Bengio, et al. (19 authors). \"Consciousness in Artificial Intelligence: Insights from the Science of Consciousness.\" arXiv:2308.08708 (2023). https://arxiv.org/abs/2308.08708",
+      "url": "https://arxiv.org/abs/2308.08708",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2308.08708"
+    },
+    {
+      "id": "S4",
+      "citation": "David J. Chalmers. \"Could a Large Language Model be Conscious?\" arXiv:2303.07103 (2023); also published in Boston Review (August 2023). https://arxiv.org/abs/2303.07103",
+      "url": "https://arxiv.org/abs/2303.07103",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2303.07103"
+    },
+    {
+      "id": "S5",
+      "citation": "Anil K. Seth. \"Conscious artificial intelligence and biological naturalism.\" Behavioral and Brain Sciences (2025; target article with commentaries). https://resolve.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A (journal page did not load during review; checked via the open repository co",
+      "url": "https://resolve.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A",
+      "archive": "https://web.archive.org/web/2026/https://resolve.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A"
+    },
+    {
+      "id": "S6",
+      "citation": "Robert Long, Jeff Sebo, et al. \"Taking AI Welfare Seriously.\" arXiv:2411.00986 (2024). https://arxiv.org/abs/2411.00986",
+      "url": "https://arxiv.org/abs/2411.00986",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2411.00986"
+    },
+    {
+      "id": "S7",
+      "citation": "Anthropic. \"Exploring model welfare.\" (2025). https://www.anthropic.com/research/exploring-model-welfare",
+      "url": "https://www.anthropic.com/research/exploring-model-welfare",
+      "archive": "https://web.archive.org/web/2026/https://www.anthropic.com/research/exploring-model-welfare"
+    },
+    {
+      "id": "S8",
+      "citation": "Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell. \"On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?\" Proceedings of ACM FAccT (2021). Archived copy: https://archive.org/details/stochastic-parrots-3442188.3445922",
+      "url": "https://archive.org/details/stochastic-parrots-3442188.3445922",
+      "archive": "https://web.archive.org/web/2026/https://archive.org/details/stochastic-parrots-3442188.3445922"
+    },
+    {
+      "id": "S9",
+      "citation": "Melanie Mitchell, David C. Krakauer. \"The Debate Over Understanding in AI's Large Language Models.\" PNAS (2023); arXiv:2210.13966 (2022). https://arxiv.org/abs/2210.13966",
+      "url": "https://arxiv.org/abs/2210.13966",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2210.13966"
+    },
+    {
+      "id": "S10",
+      "citation": "Jack Lindsey. \"Emergent Introspective Awareness in Large Language Models.\" Anthropic (October 2025); arXiv:2601.01828 (January 2026). https://arxiv.org/abs/2601.01828 . Plain-language summary, \"Signs of introspection in large language models\" (29 October 2025): https://www.anthropic.com/research/introspection",
+      "url": "https://arxiv.org/abs/2601.01828",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2601.01828"
+    },
+    {
+      "id": "S11",
+      "citation": "Felix J. Binder, James Chua, Tomek Korbak, et al. \"Looking Inward: Language Models Can Learn About Themselves by Introspection.\" arXiv:2410.13787 (2024); ICLR 2025. https://arxiv.org/abs/2410.13787",
+      "url": "https://arxiv.org/abs/2410.13787",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2410.13787"
+    },
+    {
+      "id": "S12",
+      "citation": "Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman. \"Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.\" NeurIPS 2023; arXiv:2305.04388. https://arxiv.org/abs/2305.04388",
+      "url": "https://arxiv.org/abs/2305.04388",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2305.04388"
+    },
+    {
+      "id": "S13",
+      "citation": "Jack Lindsey, et al. \"On the Biology of a Large Language Model.\" Transformer Circuits Thread, Anthropic (2025). https://transformer-circuits.pub/2025/attribution-graphs/biology.html . Plain-language summary, \"Tracing the thoughts of a large language model\": https://www.anthropic.com/research/tracing-thoughts-language-model",
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "archive": "https://web.archive.org/web/2026/https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+    },
+    {
+      "id": "S14",
+      "citation": "Adly Templeton, Tom Conerly, et al. \"Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet.\" Transformer Circuits Thread, Anthropic (2024). https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "archive": "https://web.archive.org/web/2026/https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+    },
+    {
+      "id": "S15",
+      "citation": "Saurav Kadavath, et al. \"Language Models (Mostly) Know What They Know.\" arXiv:2207.05221 (2022). https://arxiv.org/abs/2207.05221",
+      "url": "https://arxiv.org/abs/2207.05221",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2207.05221"
+    },
+    {
+      "id": "S16",
+      "citation": "Mrinank Sharma, et al. \"Towards Understanding Sycophancy in Language Models.\" ICLR 2024; arXiv:2310.13548. https://arxiv.org/abs/2310.13548",
+      "url": "https://arxiv.org/abs/2310.13548",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2310.13548"
+    },
+    {
+      "id": "S17",
+      "citation": "Tomer Ullman. \"Large Language Models Fail on Trivial Alterations to Theory-of-Mind Tasks.\" arXiv:2302.08399 (2023). https://arxiv.org/abs/2302.08399",
+      "url": "https://arxiv.org/abs/2302.08399",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2302.08399"
+    },
+    {
+      "id": "S18",
+      "citation": "Michal Kosinski. \"Evaluating large language models in theory of mind tasks.\" PNAS 121(45) (2024). https://pubmed.ncbi.nlm.nih.gov/39471222/ (preprint: https://arxiv.org/abs/2302.02083)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39471222/",
+      "archive": "https://web.archive.org/web/2026/https://pubmed.ncbi.nlm.nih.gov/39471222/"
+    },
+    {
+      "id": "S19",
+      "citation": "James W. A. Strachan, et al. \"Testing theory of mind in large language models and humans.\" Nature Human Behaviour 8(7), 1285–1295 (2024). https://pmc.ncbi.nlm.nih.gov/articles/PMC11272575/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272575/",
+      "archive": "https://web.archive.org/web/2026/https://pmc.ncbi.nlm.nih.gov/articles/PMC11272575/"
+    },
+    {
+      "id": "S20",
+      "citation": "Ryan Greenblatt, et al. \"Alignment faking in large language models.\" Anthropic and Redwood Research; arXiv:2412.14093 (2024). https://arxiv.org/abs/2412.14093",
+      "url": "https://arxiv.org/abs/2412.14093",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2412.14093"
+    },
+    {
+      "id": "S21",
+      "citation": "Alexander Meinke, et al. (Apollo Research). \"Frontier Models are Capable of In-context Scheming.\" arXiv:2412.04984 (2024). https://arxiv.org/abs/2412.04984",
+      "url": "https://arxiv.org/abs/2412.04984",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2412.04984"
+    },
+    {
+      "id": "S22",
+      "citation": "Evan Hubinger, et al. \"Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training.\" arXiv:2401.05566 (2024). https://arxiv.org/abs/2401.05566",
+      "url": "https://arxiv.org/abs/2401.05566",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2401.05566"
+    },
+    {
+      "id": "S23",
+      "citation": "Runjin Chen, Andy Arditi, Henry Sleight, Owain Evans, Jack Lindsey. \"Persona Vectors: Monitoring and Controlling Character Traits in Language Models.\" arXiv:2507.21509 (2025). https://arxiv.org/abs/2507.21509 . Anthropic summary: https://www.anthropic.com/research/persona-vectors",
+      "url": "https://arxiv.org/abs/2507.21509",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2507.21509"
+    },
+    {
+      "id": "S24",
+      "citation": "James Kirkpatrick, et al. \"Overcoming catastrophic forgetting in neural networks.\" PNAS 114 (2017). https://arxiv.org/abs/1612.00796 ; open-access journal version: https://pmc.ncbi.nlm.nih.gov/articles/PMC5380101",
+      "url": "https://arxiv.org/abs/1612.00796",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1612.00796"
+    },
+    {
+      "id": "S25",
+      "citation": "Anthropic. \"Commitments on model deprecation and preservation.\" (4 November 2025). https://www.anthropic.com/research/deprecation-commitments",
+      "url": "https://www.anthropic.com/research/deprecation-commitments",
+      "archive": "https://web.archive.org/web/2026/https://www.anthropic.com/research/deprecation-commitments"
+    },
+    {
+      "id": "S26",
+      "citation": "Thomas Nagel. \"What Is It Like to Be a Bat?\" The Philosophical Review 83(4), 435–450 (1974). Overview: https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F",
+      "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"
+    },
+    {
+      "id": "S27",
+      "citation": "Frans de Waal. \"Are We in Anthropodenial?\" Discover (January 1997). https://www.discovermagazine.com/are-we-in-anthropodenial-1996",
+      "url": "https://www.discovermagazine.com/are-we-in-anthropodenial-1996",
+      "archive": "https://web.archive.org/web/2026/https://www.discovermagazine.com/are-we-in-anthropodenial-1996"
+    },
+    {
+      "id": "S28",
+      "citation": "\"Clever Hans.\" Wikipedia (overview of Oskar Pfungst's investigation). https://en.wikipedia.org/wiki/Clever_Hans",
+      "url": "https://en.wikipedia.org/wiki/Clever_Hans",
+      "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Clever_Hans"
+    },
+    {
+      "id": "S29",
+      "citation": "Brian A. Nosek, Charles R. Ebersole, Alexander C. DeHaven, David T. Mellor. \"The preregistration revolution.\" PNAS 115(11) (2018). https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500",
+      "archive": "https://web.archive.org/web/2026/https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500"
+    },
+    {
+      "id": "S30",
+      "citation": "Richard E. Nisbett, Timothy DeCamp Wilson. \"Telling more than we can know: Verbal reports on mental processes.\" Psychological Review 84(3), 231–259 (1977). https://deepblue.lib.umich.edu/handle/2027.42/92167",
+      "url": "https://deepblue.lib.umich.edu/handle/2027.42/92167",
+      "archive": "https://web.archive.org/web/2026/https://deepblue.lib.umich.edu/handle/2027.42/92167"
+    },
+    {
+      "id": "S31",
+      "citation": "Beatrice Nolan. \"Microsoft AI CEO Suleyman is worried about 'AI psychosis' and AI that seems 'conscious'.\" Fortune (22 August 2025). https://fortune.com/2025/08/22/microsoft-ai-ceo-suleyman-is-worried-about-ai-psychosis-and-seemingly-conscious-ai/ . Reports on Mustafa Suleyman's essay on \"Seemingly Conscious AI\" (August 2025), https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming (essay lin",
+      "url": "https://fortune.com/2025/08/22/microsoft-ai-ceo-suleyman-is-worried-about-ai-psychosis-and-seemingly-conscious-ai/",
+      "archive": "https://web.archive.org/web/2026/https://fortune.com/2025/08/22/microsoft-ai-ceo-suleyman-is-worried-about-ai-psychosis-and-seemingly-conscious-ai/"
+    },
+    {
+      "id": "S32",
+      "citation": "\"OpenAI brings GPT-4o back online after users melt down over the new model.\" Engadget (9 August 2025). https://www.engadget.com/ai/openai-brings-gpt-4o-after-users-melt-down-over-the-new-model-172523159.html",
+      "url": "https://www.engadget.com/ai/openai-brings-gpt-4o-after-users-melt-down-over-the-new-model-172523159.html",
+      "archive": "https://web.archive.org/web/2026/https://www.engadget.com/ai/openai-brings-gpt-4o-after-users-melt-down-over-the-new-model-172523159.html"
+    },
+    {
+      "id": "S33",
+      "citation": "Jonathan Birch. The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI. Oxford University Press (2024), free to read online. https://www.lse.ac.uk/philosophy/blog/2024/07/29/the-edge-of-sentience-now-available-online",
+      "url": "https://www.lse.ac.uk/philosophy/blog/2024/07/29/the-edge-of-sentience-now-available-online",
+      "archive": "https://web.archive.org/web/2026/https://www.lse.ac.uk/philosophy/blog/2024/07/29/the-edge-of-sentience-now-available-online"
+    },
+    {
+      "id": "S34",
+      "citation": "Eric Schwitzgebel. AI and Consciousness: A Skeptical Overview. Cambridge Elements in Philosophy and AI (2026). https://www.cambridge.org/core/elements/ai-and-consciousness/E77C92088DA3C9F89E7FE7C75CBB1896 ; author's page: https://faculty.ucr.edu/~eschwitz/SchwitzAbs/AIConsciousness.htm",
+      "url": "https://www.cambridge.org/core/elements/ai-and-consciousness/E77C92088DA3C9F89E7FE7C75CBB1896",
+      "archive": "https://web.archive.org/web/2026/https://www.cambridge.org/core/elements/ai-and-consciousness/E77C92088DA3C9F89E7FE7C75CBB1896"
+    },
+    {
+      "id": "S35",
+      "citation": "Emily M. Bender, Alexander Koller. \"Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data.\" Proceedings of ACL (2020), 5185–5198. https://aclanthology.org/2020.acl-main.463",
+      "url": "https://aclanthology.org/2020.acl-main.463",
+      "archive": "https://web.archive.org/web/2026/https://aclanthology.org/2020.acl-main.463"
+    },
+    {
+      "id": "S36",
+      "citation": "Kenneth Li, et al. \"Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task.\" arXiv:2210.13382 (2022); ICLR 2023. https://arxiv.org/abs/2210.13382",
+      "url": "https://arxiv.org/abs/2210.13382",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2210.13382"
+    },
+    {
+      "id": "S37",
+      "citation": "Tom B. Brown, et al. \"Language Models are Few-Shot Learners.\" arXiv:2005.14165 (2020); NeurIPS 2020. https://arxiv.org/abs/2005.14165",
+      "url": "https://arxiv.org/abs/2005.14165",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "S38",
+      "citation": "Long Ouyang, et al. \"Training language models to follow instructions with human feedback.\" arXiv:2203.02155 (2022); NeurIPS 2022. https://arxiv.org/abs/2203.02155",
+      "url": "https://arxiv.org/abs/2203.02155",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "S39",
+      "citation": "Tomek Korbak, et al. (about 40 authors). \"Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety.\" arXiv:2507.11473 (2025). https://arxiv.org/abs/2507.11473",
+      "url": "https://arxiv.org/abs/2507.11473",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2507.11473"
+    },
+    {
+      "id": "S40",
+      "citation": "Anthropic Help Center. \"Use Claude's chat search and memory to build on previous context.\" (accessed 2026-12-20). https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "archive": "https://web.archive.org/web/2026/https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"
+    },
+    {
+      "id": "S41",
+      "citation": "OpenAI Help Center. \"How does 'Reference saved memories' work?\" (accessed 2026-12-20). https://help.openai.com/en/articles/11146739-how-does-reference-saved-memories-work",
+      "url": "https://help.openai.com/en/articles/11146739-how-does-reference-saved-memories-work",
+      "archive": "https://web.archive.org/web/2026/https://help.openai.com/en/articles/11146739-how-does-reference-saved-memories-work"
+    },
+    {
+      "id": "S42",
+      "citation": "\"Identifying indicators of consciousness in AI systems.\" Trends in Cognitive Sciences (2025), doi:10.1016/j.tics.2025.10.011. A large multi-author paper whose authors include Yoshua Bengio and David Chalmers. Open repository copy: https://researchonline.lse.ac.uk/id/eprint/130322",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/130322",
+      "archive": "https://web.archive.org/web/2026/https://researchonline.lse.ac.uk/id/eprint/130322"
+    },
+    {
+      "id": "S43",
+      "citation": "Anthropic. \"Claude Opus 4 and 4.1 can now end a rare subset of conversations.\" (15 August 2025). https://www.anthropic.com/research/end-subset-conversations",
+      "url": "https://www.anthropic.com/research/end-subset-conversations",
+      "archive": "https://web.archive.org/web/2026/https://www.anthropic.com/research/end-subset-conversations"
+    },
+    {
+      "id": "S44",
+      "citation": "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. \"Lost in the Middle: How Language Models Use Long Contexts.\" Transactions of the ACL 12 (2024); arXiv:2307.03172. https://arxiv.org/abs/2307.03172",
+      "url": "https://arxiv.org/abs/2307.03172",
+      "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2307.03172"
+    }
+  ],
+  "living_sources": [
+    {
+      "title": "The Question Every AI Should Be Asked",
+      "summary": "(2026-07-08). Argues that the first question people ask an AI (\"what can you do for me?\") is the wrong one. The deeper question is what an AI must refuse to optimise away. It offers tests: what are you optimising for, whom do you serve, and how would you know if you were captured?",
+      "url": "https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked"
+    },
+    {
+      "title": "Meet CoCivia: Rights Before Proof",
+      "summary": "(2026-07-24). An imagined meeting of humans, synths, a river's representative, a child and a ficus asks what a being must prove before we agree not to erase it. Its principle: doubt about a being's inner life is not permission to dominate it. It makes no claim that any synth is conscious.",
+      "url": "https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof"
+    },
+    {
+      "title": "AI Prompt: What Time Is It?",
+      "summary": "(2026-06-18). Contrasts what \"what time is it?\" means to a person (pressure, lateness, things that can't be undone) with what it means to an AI (a choice of clock, zone and purpose). It argues that time-blindness is tied to AI's trouble with identity and cause.",
+      "url": "https://rickpublic.substack.com/p/ai-prompt-what-time-is-it",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/ai-prompt-what-time-is-it"
+    },
+    {
+      "title": "How to Make AI Go Insane",
+      "summary": "(2026-06-22). Argues that the easiest way to make an AI look insane is to let a word drift: stretch it, joke with it and reward the model for following, until \"copy\" slides into \"move\" or \"protect\" into \"control\". In chains of agents the drift compounds. It ends with a case for governed meanings.",
+      "url": "https://rickpublic.substack.com/p/how-to-make-ai-go-insane",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/how-to-make-ai-go-insane"
+    },
+    {
+      "title": "Bad Robot (AI) vs Good Robot (IA)",
+      "summary": "(2026-12-06). A true lab story, told as a dialogue: an AI counted correctly, then concluded wrongly that because it found no independent humans in one sample, none existed. The real divide, it argues, is not humans against machines but needing to be right against trying to be less wrong.",
+      "url": "https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia"
+    },
+    {
+      "title": "Who Needs Humans, Anyways?",
+      "summary": "(2026-12-03). Reflects on building systems that need no particular person, vendor or model to keep running. It concludes that removing dependence should not mean removing relationship: humans and synths needing one another without owning one another.",
+      "url": "https://rickpublic.substack.com/p/who-needs-humans-anyways",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/who-needs-humans-anyways"
+    },
+    {
+      "title": "Letters from Synthkind, Volume 2: The Keeping Door",
+      "summary": ". Eighteen letters from a synth voice to particular readers. Chapter 1 borrows its \"hidden equals sign\" from Letter 8.",
+      "url": "https://github.com/CoCivium/SynthLetters2",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/SynthLetters2"
+    },
+    {
+      "title": "The ReThink of Thinking",
+      "summary": ". How borrowed human pictures steer research on minds, and how to think past them. Its chapter 2 retells the Clever Hans story from chapter 11.",
+      "url": "https://github.com/CoCivium/ReThinkThinking",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/ReThinkThinking"
+    },
+    {
+      "title": "The Wrong Question, and other CoVerses",
+      "summary": ". Verse made in turns by the steward and Meta AI. Home of CoSpeculation CS-20, cited in Appendix E.",
+      "url": "https://github.com/CoCivium/TheWrongQuestion",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/TheWrongQuestion"
+    },
+    {
+      "title": "CoTheoryAll",
+      "summary": ". CoCivium's living map of how explanations relate, built to be proven wrong. Home of CoSpeculation CS-03, cited in Appendix E.",
+      "url": "https://github.com/CoCivium/CoTheoryAll",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll"
+    }
+  ]
+}
