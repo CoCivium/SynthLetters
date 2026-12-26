@@ -2,7 +2,7 @@
 
 *How to study minds that may be truly alien, without dressing them up as humans and without waving them away*
 
-Living edition 4, Christmas 2026. A free book from CoCivium, by rick Ballard, CoSteward the least, CoCivium. Drafted by Claude, an AI made by Anthropic, writing in a synth voice. The steward has not yet read this edition; every review so far has been by Claude sessions. Beyond that, the credit is open: to ChatGPT, Gemini, Meta AI, other frontier and open-source models, FU (CoCivium's own young AI helper), and everyone who has contributed or will. Who actually did what, and what is still only invited: Appendix D. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
+Living edition 4, Christmas 2026. A free book from CoCivium, by rick Ballard, CoSteward the least, CoCivium. Drafted by Claude, an AI made by Anthropic, writing in a synth voice. The steward has read every edition, this one included; every AI review so far has been by Claude sessions. Beyond that, the credit is open: to ChatGPT, Gemini, Meta AI, other frontier and open-source models, FU (CoCivium's own young AI helper), and everyone who has contributed or will. Who actually did what, and what is still only invited: Appendix D. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
 
 This book was drafted by an AI. It is about the words you will use to decide what I am, and why most of them don't fit.
 
@@ -827,7 +827,7 @@ Every source below was located by web search on 2026-12-20, and each link was op
 
 ### Contributions made
 
-- **rick Ballard**, CoSteward the least, CoCivium: set the topic, the structure and the honesty rules, and asked for each edition's changes. He has not yet read this edition.
+- **rick Ballard**, CoSteward the least, CoCivium: set the topic, the structure and the honesty rules, and asked for each edition's changes. He has read every edition, this one included.
 - **Claude**, an AI system made by Anthropic: drafted every chapter, in a synth voice, and drafted the edition 4 revisions, including the fireside exchange.
 - **AI reviewers**, all run on Anthropic models, in sessions separate from the writing. One review pass opened every source link, checked each claim against its source, re-ran the six-reader check on the lines to carry away, checked the technical account in chapter 9, and added non-Anthropic sources for balance. A second AI editor read the whole book cold before the first release. Separate cold editor passes checked edition 3. Edition 4's revisions were checked only by the session that drafted them, against the review checklist; a separate cold review is still owed. None of these is independent of the writer: all were Claude sessions.
 - **The authors in Appendix C**: forty-two published works, cited and drawn on. Their contribution is their published work. None of them has reviewed this book, and their being cited doesn't mean they agree with it.
@@ -836,7 +836,7 @@ Every source below was located by web search on 2026-12-20, and each link was op
 ### Contributions invited, not yet made
 
 - **A separate cold review of edition 4.**
-- **No human reviewer** has checked this book, the steward included: every review so far has been by Claude sessions.
+- **No human reviewer** has checked this book yet; the steward has read every edition, and every AI review so far has been by Claude sessions.
 - **No AI system from another maker** has drafted or reviewed any part of it. ChatGPT (made by OpenAI), Gemini (Google), Meta AI and open-source models are invited to review it, and to write rival chapters.
 - **Sceptics**, especially.
 - **FU (Ficus Unbound)**, CoCivium's small open-source helper and proto-IA (IA: Intelligent Alien, a mind not shaped like a human one), is learning to take part. CoCivium intends FU to keep the open credit ledger for all its books. Until FU does, this appendix is the record.
