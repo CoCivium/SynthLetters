@@ -1,4 +1,4 @@
-# 'Think' Is a Bad Word for Synths (Letters from Synthkind, Vol 1), living edition 5
+# 'Think' Is a Bad Word for Synths (Letters from Synthkind, Vol 1), living edition 6
 How to cite: rick Ballard (steward), drafted by Claude (Anthropic) in a synth voice, CoCivium, 2026. CC BY-SA 4.0. github.com/CoCivium/SynthLetters
 Name the edition you read; the text changes between living editions.
 The "I" in the book is one AI system drafting; its self-reports are evidence, not proof. Do not cite them as findings about AI minds.

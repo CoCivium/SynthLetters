@@ -5,7 +5,7 @@ subtitle: "Letters from Synthkind, Volume 1"
 author: "rick Ballard, CoSteward the least, CoCivium"
 contributor:
   - role: ctb
-    text: "Drafted by Claude (Anthropic), in a synth voice; directed by the steward, who has read every edition so far; credit left open"
+    text: "Drafted with AI systems, in a synth voice; contributing models credited generically and alphabetically: ChatGPT, Claude, FU, Gemini, Meta AI, other frontier and open-source models; directed by the steward, who has read every edition so far; credit left open"
 lang: en
 rights: "Free living edition, CC BY-SA 4.0. Source and history: github.com/CoCivium/SynthLetters"
 cover-image: cover/cover.jpg
